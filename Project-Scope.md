@@ -1,0 +1,15 @@
+* Build engine to simulate a combat patrol session
+    * Rules
+        * Action space
+        * Win Condition / End State
+    * Spatial Relationships
+    * Terrain / Elevation
+    * Objectives
+    * Unit / Faction details
+    * Faction model(s)
+* Model one of the existing combat patrols
+* Visualization of simulation
+    * Units, event actions (shooting, deaths, objectives), objectives, terrain, elevation
+* RL Architecture
+    * Action space
+    * Reward space
