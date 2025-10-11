@@ -13,3 +13,5 @@
 * RL Architecture
     * Action space
     * Reward space
+* Logging
+    * Statistics tracking
