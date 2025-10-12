@@ -17,8 +17,6 @@
     * Units, event actions (shooting, deaths, objectives), objectives, terrain, elevation
 * Infrastructure
     * Microservice architecture
-        * Frontend
-        * Backend
-            * volume for saving data / logging
+        * MVC
         * Inference service and ml model
             * One for each model that we have trained
