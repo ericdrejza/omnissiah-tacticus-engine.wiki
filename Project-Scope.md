@@ -18,5 +18,7 @@
 * Infrastructure
     * Microservice architecture
         * MVC
+            * Image name template: ote:<major_ver>.<minor_ver>
         * Inference service and ml model
             * One for each model that we have trained
+            * Image name template: ote-inference-<faction>-<personality/strategy>:<major_ver>.<minor_ver>.<iteration>
