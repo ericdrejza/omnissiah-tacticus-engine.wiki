@@ -8,10 +8,17 @@
     * Unit / Faction details
     * Faction model(s)
 * Model one of the existing combat patrols
-* Visualization of simulation
-    * Units, event actions (shooting, deaths, objectives), objectives, terrain, elevation
+* Logging and data persistence
 * RL Architecture
     * Action space
     * Reward space
-* Logging
-    * Statistics tracking
+* Visualization of simulation
+    * Faction ML model selection
+    * Units, event actions (shooting, deaths, objectives), objectives, terrain, elevation
+* Infrastructure
+    * Microservice architecture
+        * Frontend
+        * Backend
+            * volume for saving data / logging
+        * Inference service and ml model
+            * One for each model that we have trained
