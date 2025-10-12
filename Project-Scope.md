@@ -21,4 +21,4 @@
             * Image name template: ote:<major_ver>.<minor_ver>
         * Inference service and ml model
             * One for each model that we have trained
-            * Image name template: ote-inference-\<faction>-<\quality>:<major_ver>.<minor_ver>.<iteration>
+            * Image name template: ote-inference-\<faction>-\<quality>:<major_ver>.<minor_ver>.<iteration>
