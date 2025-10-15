@@ -7,6 +7,7 @@
     * Objectives
     * Unit / Faction details
     * Faction model(s)
+    * Use distributions to simulate dice rolls for performance benefits
 * Model one of the existing combat patrols
 * Logging and data persistence
 * RL Architecture
